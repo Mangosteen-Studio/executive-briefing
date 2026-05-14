@@ -1,8 +1,8 @@
 interface:
   display_name: "Executive Briefing"
-  short_description: "Plan executive briefings and demos"
+  short_description: "Qualify and plan executive briefings"
   brand_color: "#D8B35A"
-  default_prompt: "Use $executive-briefing to sell, plan, or run an executive briefing or executive demo for a target account."
+  default_prompt: "Use $executive-briefing to qualify, sell, plan, or run an executive briefing or executive demo for a target account."
 
 policy:
   allow_implicit_invocation: true

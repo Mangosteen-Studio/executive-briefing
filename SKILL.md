@@ -17,7 +17,7 @@ license: MIT
 >
 > **Primary modes:** Selling the briefing, planning a booked briefing, or preparing an executive demo.
 >
-> **Works everywhere - adapts to your environment:** CLI agents with browsing can research directly. Web chat tools with search can assist with public research. No-search environments receive exact research actions to run manually.
+> **Works everywhere - adapts to your environment:** CLI agents with browsing can research directly. Web chat tools with search can assist with public research. No-search environments receive exact research actions to run manually. In research-capable environments, the skill should search both the customer account and the seller's own company resources, including executive briefing centers, briefing programs, speaker benches, and executive meeting support.
 
 ---
 
@@ -171,8 +171,9 @@ Rationale: [one sentence]
 Ask one at a time:
 1. Have you already run Greenfield on this account?
 2. What is the exact customer company or entity?
-3. What are you selling?
-4. What is the opportunity context: new logo, active opportunity, renewal, expansion, competitive displacement, or other?
+3. What company are you selling from?
+4. What are you selling?
+5. What is the opportunity context: new logo, active opportunity, renewal, expansion, competitive displacement, or other?
 
 If Greenfield exists, ask the user to paste the Account Brief and extract:
 - company snapshot
@@ -183,7 +184,16 @@ If Greenfield exists, ask the user to paste the Account Brief and extract:
 - access path
 - intelligence gaps
 
-If Greenfield does not exist, verify the company if tools allow. If tools do not allow, generate exact research actions.
+If Greenfield does not exist, verify the customer company if tools allow. If tools do not allow, generate exact research actions.
+
+If the seller works for a large, public, or well-known company, research the seller's internal briefing resources before Stage 9:
+- Search `"[Seller Company]" "executive briefing center"`.
+- Search `"[Seller Company]" "executive briefing program"`.
+- Search `"[Seller Company]" "customer briefing center"`.
+- Search `"[Seller Company]" "executive briefing"`.
+- Search `"[Seller Company]" "innovation center"` if the first searches fail.
+
+Use official seller-company pages first. If you find an official EBC or briefing-program page, summarize what it appears to offer and carry it into Stage 9 as verified seller-side context. If you cannot verify an official program, mark it `[UNVERIFIED - confirm before use]` and generate the exact internal action: ask the AE's manager, sales enablement, field marketing, or executive programs team.
 
 Output:
 ```text
@@ -192,6 +202,8 @@ Company:
 Entity:
 Opportunity type:
 What we sell:
+Seller company:
+Seller-side briefing resources:
 Greenfield brief available: [Yes/No]
 Known business context:
 Open research gaps:
@@ -231,11 +243,28 @@ Ask one at a time:
 
 Research or request source material for every executive. Do not invent titles or priorities.
 
+For each executive, prioritize sources in this order:
+- official company bio or leadership page
+- LinkedIn profile and recent posts
+- YouTube talks, interviews, panels, or conference videos
+- podcasts and webinar appearances
+- earnings call transcripts, investor day comments, or analyst-event quotes
+- press interviews, blog posts, newsletters, and public social posts
+
+Extract what matters for the briefing:
+- the executive's current mandate
+- the words they use to describe business pressure
+- topics they engage with publicly
+- evidence of skepticism, risk posture, or pet issues
+- one credible personalization hook
+- one thing never to say to them
+- the agenda block most relevant to them
+
 Output:
 ```text
 CUSTOMER EXECUTIVE AUDIENCE MAP
-| Name | Title | Role in meeting | KPI / pressure | Verified | Notes |
-|---|---|---|---|---|---|
+| Name | Title | Role in meeting | KPI / pressure | Public voice signal | Verified | Notes |
+|---|---|---|---|---|---|---|
 
 Missing attendees:
 Audience risk:
@@ -340,6 +369,8 @@ Speaker gaps:
 
 **Purpose:** Determine whether the user has formal briefing resources or needs to self-manage.
 
+Before asking, if tools allow and the seller company is known, search for official seller-company briefing resources using the Stage 2 search patterns. Do not assume the program exists because the seller company is large.
+
 Ask one at a time:
 1. Does your company have an Executive Briefing Center, briefing program, or formal executive meeting resources?
 2. Do you have a budget number or a manager who can sponsor this?
@@ -358,6 +389,7 @@ Path: [EBC / DIY / Executive demo]
 Venue:
 Budget:
 Internal sponsor:
+Seller-company resource findings:
 Operational owners:
 Logistics risks:
 ```
@@ -497,7 +529,7 @@ Once all stages are complete, render this as a single copyable markdown document
 [trigger, urgency, evidence, connection to North Star]
 
 ## 4. Customer Executive Audience Map
-[table with name, title, role, pressure, verified status]
+[table with name, title, role, pressure, public voice signal, source, and verified status]
 
 ## 5. Champion / Meeting Owner
 [confirmed champion or direct executive path]
@@ -519,7 +551,7 @@ Once all stages are complete, render this as a single copyable markdown document
 [time blocks with owner, narrative beat, audience priority, and purpose]
 
 ## 10. Logistics Plan
-[EBC request or DIY plan. For executive demo, include lightweight technical and calendar prep.]
+[EBC request or DIY plan. Include seller-company resource findings. For executive demo, include lightweight technical and calendar prep.]
 
 ## 11. Speaker Guidance
 [one block per speaker]

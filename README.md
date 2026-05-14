@@ -33,6 +33,8 @@ It walks the AE through a disciplined 12-stage process:
 
 The final output is an **Executive Briefing Plan**.
 
+When the AI has research access, it should also look up the seller's own company resources: Executive Briefing Center pages, customer briefing programs, innovation centers, field marketing support, and executive meeting resources. For customer executives, it looks beyond title and LinkedIn: public talks, YouTube interviews, podcasts, webinars, earnings-call quotes, and conference appearances can all shape the point of view and agenda.
+
 ---
 
 ## How to use

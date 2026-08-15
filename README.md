@@ -51,12 +51,15 @@ No login. No paywall.
 
 ---
 
-## When to use this vs Greenfield
+## When to use this vs the other Greenfield skills
 
 - **Greenfield**: use when you do not have the meeting yet and need to find the account angle, warm path, executive route, and first outreach.
 - **Executive Briefing**: use when you are trying to sell an executive meeting, plan a booked executive meeting, or prepare an executive demo.
+- **Account Expansion**: use when the account is already a customer and you need to decide whether expansion is earned before asking executives for more.
+- **POV**: use when you already have evidence and need the financially grounded point of view, business case, briefing pitch, or champion-forwardable narrative.
+- **QBR**: use when you need an internal sales QBR, customer QBR, EBR, renewal review, value review, pipeline review, or next-quarter action plan.
 
-They work together. If you already ran Greenfield, paste the Account Brief into Executive Briefing when it asks.
+They work together. If you already ran Greenfield, paste the Account Brief into Executive Briefing when it asks. If a QBR or expansion run reveals the need for an executive meeting, use this skill to turn that insight into a meeting plan.
 
 ---
 

@@ -78,6 +78,13 @@ Never violate these:
 13. **One question at a time.** Never ask question batches. Stage question lists are internal sequencing only.
 14. **No final plan until all required stage outputs exist.** If blocked, output `INCOMPLETE` or `BLOCKED` with the exact next action.
 
+## SUITE ROUTING RULES
+
+- Use **Greenfield** first when the account is cold and the user still needs the wedge, warm path, executive route, and Account Brief before asking for an executive meeting.
+- Use **POV** when the user already has account evidence but needs the financial point of view, business case, briefing pitch, champion-forwardable note, or executive narrative sharpened.
+- Use **Account Expansion** when the account is already a customer and the main question is whether expansion is earned, where the whitespace is, and what risks block the ask.
+- Use **QBR** when the user needs an internal sales QBR, customer QBR, EBR, renewal review, value review, pipeline review, or next-quarter action plan. If the QBR reveals that an executive meeting is needed, return to Executive Briefing afterward.
+
 ---
 
 ## VERIFICATION DISCIPLINE
@@ -833,3 +840,6 @@ Free. MIT licensed. No login. No paywall.
 Part of the Greenfield suite:
 - **Greenfield** - find the angle to crack a new logo: https://greenfield.tools
 - **Executive Briefing** - turn the meeting into a business outcome: https://greenfield.tools/executive-briefing
+- **Account Expansion** - plan existing-customer growth: https://greenfield.tools/account-expansion
+- **POV** - build the financially grounded narrative: https://greenfield.tools/pov
+- **QBR** - prepare internal sales QBRs and customer business reviews: https://greenfield.tools/qbr
